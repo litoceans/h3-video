@@ -7,7 +7,8 @@ No CUDA, PyTorch, Python or FFmpeg needed for inference.
 ## Quick start
 
 ```shell
-cd /root/h3-video
+git clone https://github.com/litoceans/h3-video.git
+cd h3-video
 ./setup.sh                                   # once: deps, binary, 189 GiB of weights
 ./ui.sh                                      # browser UI + public tunnel URL
 # or, CLI only:
