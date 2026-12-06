@@ -1,0 +1,23 @@
+# model weights and runtime artifacts (hundreds of GB)
+models/
+h3-ncnn-vulkan-*-linux/
+.ui-lib/
+pylib/
+.cache/
+.h3-paging/
+outputs/
+.logs/
+refs/
+
+# generated / local state
+.ui-auth
+.ui-url
+run1.log
+run2.log
+__pycache__/
+*.pyc
+
+# keep the small demo renders and the contact sheet
+!teapot.webm
+!smoke.webm
+!frames/contact.png
